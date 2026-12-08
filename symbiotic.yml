@@ -1,0 +1,4 @@
+# SYMBIOTIC SECURITY CONFIGURATION FILE
+blocking:
+  severity_threshold: low
+  
